@@ -73,5 +73,5 @@
     "eslint": "8.56.0",
     "eslint-config-next": "15.5.29"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.31.0"
 }
